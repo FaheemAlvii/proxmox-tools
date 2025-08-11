@@ -1,0 +1,13 @@
+# Proxmox Tools Configuration
+# Copy this file to config.conf and edit as needed
+
+# Default storage for snapshots
+DEFAULT_STORAGE="local-lvm"
+
+# Default retention settings
+DEFAULT_KEEP_COUNT=5
+DEFAULT_RETENTION_DAYS=7
+
+# Logging
+LOG_FILE="proxmox-tools.log"
+LOG_LEVEL="INFO"

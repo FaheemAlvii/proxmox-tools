@@ -1,0 +1,9 @@
+# Proxmox VM List
+# One VM/CT ID per line
+# Lines starting with # are comments
+
+100
+101
+102
+200
+201
